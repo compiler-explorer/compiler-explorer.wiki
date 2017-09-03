@@ -2,6 +2,9 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 
 * [kvasir mpl](https://github.com/kvasir-io/mpl) trunk - `/opt/compiler-explorer/libs/kvasir/mpl/trunk/src/kvasir`
 * [boost](http://www.boost.org/) 1.64 - `/opt/compiler-explorer/libs/boost_1_64_0`
-* [cmcstl2](https://github.com/CaseyCarter/cmcstl2) - `/opt/compiler-explorer/libs/cmcstl2/include`
-* [GSL](https://github.com/Microsoft/GSL) - `/opt/compiler-explorer/libs/GSL/include`
-* [gsl-lite](https://github.com/martinmoene/gsl-lite) - `/opt/compiler-explorer/libs/gsl-lite/include`
+* [boost](http://www.boost.org/) 1.65 - `/opt/compiler-explorer/libs/boost_1_65_0`
+* [cmcstl2](https://github.com/CaseyCarter/cmcstl2) trunk - `/opt/compiler-explorer/libs/cmcstl2/include`
+* [GSL](https://github.com/Microsoft/GSL) trunk - `/opt/compiler-explorer/libs/GSL/include`
+* [gsl-lite](https://github.com/martinmoene/gsl-lite) trunk - `/opt/compiler-explorer/libs/gsl-lite/include`
+
+Trunk versions are updated nightly.
