@@ -1,0 +1,7 @@
+Compiler Explorer has a number of pre-installed libraries. They can be added by passing the `-I/opt/compiler-explorer/lib/path/to/library/includes` compiler option. The following libraries are installed:
+
+* [kvasir mpl](https://github.com/kvasir-io/mpl) trunk - `/opt/compiler-explorer/libs/kvasir/mpl/trunk/src/kvasir`
+* [boost](http://www.boost.org/) 1.64 - `/opt/compiler-explorer/libs/boost_1_64_0`
+* [cmcstl2](https://github.com/CaseyCarter/cmcstl2) - `/opt/compiler-explorer/libs/cmcstl2/include`
+* [GSL](https://github.com/Microsoft/GSL) - `/opt/compiler-explorer/libs/GSL/include`
+* [gsl-lite](https://github.com/martinmoene/gsl-lite) - `/opt/compiler-explorer/libs/gsl-lite/include`
