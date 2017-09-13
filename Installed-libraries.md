@@ -10,3 +10,5 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |[gsl-lite](https://github.com/martinmoene/gsl-lite)| trunk   | `/opt/compiler-explorer/libs/gsl-lite/include` |
 
 NOTE: Trunk versions are updated nightly.
+
+**CE Pro tip** : You can `#include` a Github permalink to a header file. Warning, transitive inclusion is not yet supported. For more information see [this discussion](https://github.com/mattgodbolt/compiler-explorer/issues/421#issuecomment-302671037).
