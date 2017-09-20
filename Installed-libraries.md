@@ -1,6 +1,6 @@
-Compiler Explorer has a number of pre-installed libraries. They can be added by using the library dropdown.
+Compiler Explorer has a number of pre-installed libraries. *If you are using the beta, they can be added by using the recently added library dropdown.*
 
- If you prefer, you can use the manual way by adding the `-I<include_path>` compiler option where `<include_path>` is the *Include path* of the corresponding library found in the following table
+ You can use them by adding the `-I<include_path>` compiler option where `<include_path>` is the *Include path* of the corresponding library found in the following table
 
 |           Library name                           |  Version |               Include path                    |
 |--------------------------------------------------|----------|-----------------------------------------------|
