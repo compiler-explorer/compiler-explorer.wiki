@@ -1,16 +1,29 @@
-Compiler Explorer has a number of pre-installed libraries. *If you are using the beta, they can be added by using the recently added library dropdown.*
+Compiler Explorer has a number of pre-installed libraries. They can be added by using the recently added library dropdown.
 
- You can use them by adding the `-I<include_path>` compiler option where `<include_path>` is the *Include path* of the corresponding library found in the following table
+ You can also use them by manually adding the `-I<include_path>` compiler option where `<include_path>` is the *Include path* of the corresponding library found in the following table
+
+**NOTE:** Trunk versions are updated nightly.
+
+## C++ Libraries
 
 |           Library name                           |  Version |               Include path                    |
 |--------------------------------------------------|----------|-----------------------------------------------|
-|[boost](http://www.boost.org/)                    |  1.65    |    `/opt/compiler-explorer/libs/boost_1_65_0` |
-|[boost](http://www.boost.org/)                    |  1.64    |    `/opt/compiler-explorer/libs/boost_1_64_0` |
-|[kvasir mpl](https://github.com/kvasir-io/mpl)    |  trunk   |`/opt/compiler-explorer/libs/kvasir/mpl/trunk/src/kvasir` |
-|[cmcstl2](https://github.com/CaseyCarter/cmcstl2) |  trunk   | `/opt/compiler-explorer/libs/cmcstl2/include` |
-| [GSL](https://github.com/Microsoft/GSL)          |  trunk   |  `/opt/compiler-explorer/libs/GSL/include`    |
-|[gsl-lite](https://github.com/martinmoene/gsl-lite)| trunk   | `/opt/compiler-explorer/libs/gsl-lite/include` |
+|[boost](http://www.boost.org/)                    |  1.65    |`/opt/compiler-explorer/libs/boost_1_65_0`     |
+|[boost](http://www.boost.org/)                    |  1.64    |`/opt/compiler-explorer/libs/boost_1_64_0`     |
+|[Kvasir::mpl](https://github.com/kvasir-io/mpl)   |  trunk   |`/opt/compiler-explorer/libs/kvasir/mpl/trunk/src/kvasir`|
+|[cmcstl2](https://github.com/CaseyCarter/cmcstl2) |  trunk   |`/opt/compiler-explorer/libs/cmcstl2/include`  |
+|[GSL](https://github.com/Microsoft/GSL)           |  trunk   |`/opt/compiler-explorer/libs/GSL/include`      |
+|[gsl-lite](https://github.com/martinmoene/gsl-lite)| trunk   |`/opt/compiler-explorer/libs/gsl-lite/include` |
 
-NOTE: Trunk versions are updated nightly.
+## D Libraries
 
-**CE Pro tip** : You can `#include` a Github permalink to a header file. WARNING, transitive inclusion is not yet supported. For more information see [this discussion](https://github.com/mattgodbolt/compiler-explorer/issues/421#issuecomment-302671037).
+|           Library name                           |  Version |               Include path                    |
+|--------------------------------------------------|----------|-----------------------------------------------|
+|[mir-algorithm](http://docs.algorithm.dlang.io/latest/index.html)|trunk|`/opt/compiler-explorer/libs/d/mir-algorithm-trunk/source`|
+|[mir-algorithm](http://docs.algorithm.dlang.io/latest/index.html)|0.6.13|`/opt/compiler-explorer/libs/d/mir-algorithm-v0.6.13/source`|
+|[mir-algorithm](http://docs.algorithm.dlang.io/latest/index.html)|0.5.17|`/opt/compiler-explorer/libs/d/mir-algorithm-v0.5.17/source`|
+|[mir-glas](http://docs.glas.dlang.io/latest/index.html)|trunk|`/opt/compiler-explorer/libs/d/mir-glas-trunk/source`|
+|[mir-glas](http://docs.glas.dlang.io/latest/index.html)|0.2.3|`/opt/compiler-explorer/libs/d/mir-glas-v0.2.3/source`|
+|[mir-glas](http://docs.glas.dlang.io/latest/index.html)|0.1.5|`/opt/compiler-explorer/libs/d/mir-glas-v0.1.5/source`|
+
+**CE _C++_ Pro tip** : You can `#include` a Github permalink to a header file. (WARNING, transitive inclusion is not yet supported. For more information see [this discussion](https://github.com/mattgodbolt/compiler-explorer/issues/421#issuecomment-302671037))
