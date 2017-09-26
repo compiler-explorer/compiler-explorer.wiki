@@ -8,6 +8,7 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 
 |           Library name                           |  Version |               Include path                    |
 |--------------------------------------------------|----------|-----------------------------------------------|
+|[abseil](http://www.abseil.io)                    |  trunk   | `/opt/compiler-explorer/libs/abseil`          |
 |[boost](http://www.boost.org/)                    |  1.65    |`/opt/compiler-explorer/libs/boost_1_65_0`     |
 |[boost](http://www.boost.org/)                    |  1.64    |`/opt/compiler-explorer/libs/boost_1_64_0`     |
 |[Kvasir::mpl](https://github.com/kvasir-io/mpl)   |  trunk   |`/opt/compiler-explorer/libs/kvasir/mpl/trunk/src/kvasir`|
