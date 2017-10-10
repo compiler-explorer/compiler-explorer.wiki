@@ -15,6 +15,7 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |[cmcstl2](https://github.com/CaseyCarter/cmcstl2) |  trunk   |`/opt/compiler-explorer/libs/cmcstl2/include`  |
 |[GSL](https://github.com/Microsoft/GSL)           |  trunk   |`/opt/compiler-explorer/libs/GSL/include`      |
 |[gsl-lite](https://github.com/martinmoene/gsl-lite)| trunk   |`/opt/compiler-explorer/libs/gsl-lite/include` |
+|[ctre](https://github.com/hanickadot/compile-time-regular-expressions)| trunk   |`/opt/compiler-explorer/libs/ctre/include` |
 
 ## D Libraries
 
