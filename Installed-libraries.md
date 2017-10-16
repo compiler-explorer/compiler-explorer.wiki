@@ -16,7 +16,8 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |[GSL](https://github.com/Microsoft/GSL)           |  trunk   |`/opt/compiler-explorer/libs/GSL/include`      |
 |[gsl-lite](https://github.com/martinmoene/gsl-lite)| trunk   |`/opt/compiler-explorer/libs/gsl-lite/include` |
 |[ctre](https://github.com/hanickadot/compile-time-regular-expressions)| trunk   |`/opt/compiler-explorer/libs/ctre/include` |
-
+|[ranges-v3](https://ericniebler.github.io/range-v3/index.html)| 0.3.0   |`/opt/compiler-explorer/libs/rangesv3/0.3.0/include` |
+|[ranges-v3](https://ericniebler.github.io/range-v3/index.html)| trunk   |`/opt/compiler-explorer/libs/rangesv3/trunk/include` |
 ## D Libraries
 
 |           Library name                           |  Version |               Include path                    |
