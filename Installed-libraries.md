@@ -23,6 +23,7 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |           Library name                           |  Version |               Include path                    |
 |--------------------------------------------------|----------|-----------------------------------------------|
 |[mir-algorithm](http://docs.algorithm.dlang.io/latest/index.html)|trunk|`/opt/compiler-explorer/libs/d/mir-algorithm-trunk/source`|
+|[mir-algorithm](http://docs.algorithm.dlang.io/latest/index.html)|0.6.21|`/opt/compiler-explorer/libs/d/mir-algorithm-v0.6.21/source`|
 |[mir-algorithm](http://docs.algorithm.dlang.io/latest/index.html)|0.6.13|`/opt/compiler-explorer/libs/d/mir-algorithm-v0.6.13/source`|
 |[mir-algorithm](http://docs.algorithm.dlang.io/latest/index.html)|0.5.17|`/opt/compiler-explorer/libs/d/mir-algorithm-v0.5.17/source`|
 |[mir-glas](http://docs.glas.dlang.io/latest/index.html)|trunk|`/opt/compiler-explorer/libs/d/mir-glas-trunk/source`|
