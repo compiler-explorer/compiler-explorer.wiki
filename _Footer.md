@@ -1,0 +1,1 @@
+If you notice the wiki is outdated, please let us know so we can fix it as soon as posible!
