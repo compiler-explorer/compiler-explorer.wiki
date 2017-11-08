@@ -8,16 +8,25 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 
 |           Library name                           |  Version |               Include path                    |
 |--------------------------------------------------|----------|-----------------------------------------------|
-|[abseil](http://www.abseil.io)                    |  trunk   | `/opt/compiler-explorer/libs/abseil`          |
-|[boost](http://www.boost.org/)                    |  1.65    |`/opt/compiler-explorer/libs/boost_1_65_0`     |
-|[boost](http://www.boost.org/)                    |  1.64    |`/opt/compiler-explorer/libs/boost_1_64_0`     |
-|[Kvasir::mpl](https://github.com/kvasir-io/mpl)   |  trunk   |`/opt/compiler-explorer/libs/kvasir/mpl/trunk/src/kvasir`|
+|[Abseil](http://www.abseil.io)                    |  trunk   | `/opt/compiler-explorer/libs/abseil`          |
+|[Boost](http://www.boost.org/)                    |  1.65    |`/opt/compiler-explorer/libs/boost_1_65_0`     |
+|[Boost](http://www.boost.org/)                    |  1.64    |`/opt/compiler-explorer/libs/boost_1_64_0`     |
 |[cmcstl2](https://github.com/CaseyCarter/cmcstl2) |  trunk   |`/opt/compiler-explorer/libs/cmcstl2/include`  |
+|[ctre](https://github.com/hanickadot/compile-time-regular-expressions)| trunk   |`/opt/compiler-explorer/libs/ctre/include` |
+|[dlib](http://dlib.net/)                          |  trunk   |`/opt/compiler-explorer/libs/dlib/trunk`       |
+|[dlib](http://dlib.net/)                          |  19.7    |`/opt/compiler-explorer/libs/dlib/v19.7`       |
+|[Eigen](http://eigen.tuxfamily.org/)              |  trunk   |`/opt/compiler-explorer/libs/eigen/vtrunk`     |
+|[Eigen](http://eigen.tuxfamily.org/)              |  3.3.4   |`/opt/compiler-explorer/libs/eigen/v3.3.4`     |
+|[Google Benchmark](https://github.com/google/benchmark)|trunk|`/opt/compiler-explorer/libs/google-benchmark/trunk/include`|
+|[Google Benchmark](https://github.com/google/benchmark)|1.2.0|`/opt/compiler-explorer/libs/google-benchmark/v1.2.0/include`|
 |[GSL](https://github.com/Microsoft/GSL)           |  trunk   |`/opt/compiler-explorer/libs/GSL/include`      |
 |[gsl-lite](https://github.com/martinmoene/gsl-lite)| trunk   |`/opt/compiler-explorer/libs/gsl-lite/include` |
-|[ctre](https://github.com/hanickadot/compile-time-regular-expressions)| trunk   |`/opt/compiler-explorer/libs/ctre/include` |
-|[ranges-v3](https://ericniebler.github.io/range-v3/index.html)| 0.3.0   |`/opt/compiler-explorer/libs/rangesv3/0.3.0/include` |
 |[ranges-v3](https://ericniebler.github.io/range-v3/index.html)| trunk   |`/opt/compiler-explorer/libs/rangesv3/trunk/include` |
+|[ranges-v3](https://ericniebler.github.io/range-v3/index.html)| 0.3.0   |`/opt/compiler-explorer/libs/rangesv3/0.3.0/include` |
+|[Kvasir::mpl](https://github.com/kvasir-io/mpl)   |  trunk   |`/opt/compiler-explorer/libs/kvasir/mpl/trunk/src`|
+|[xtensor](http://quantstack.net/xtensor)          |  trunk   |`/opt/compiler-explorer/libs/xtensor/include`  |
+
+
 ## D Libraries
 
 |           Library name                           |  Version |               Include path                    |
