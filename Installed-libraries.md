@@ -11,6 +11,7 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |[Abseil](http://www.abseil.io)                    |  trunk   | `/opt/compiler-explorer/libs/abseil`          |
 |[Boost](http://www.boost.org/)                    |  1.65    |`/opt/compiler-explorer/libs/boost_1_65_0`     |
 |[Boost](http://www.boost.org/)                    |  1.64    |`/opt/compiler-explorer/libs/boost_1_64_0`     |
+|[CCTZ](https://github.com/google/cctz)            |  trunk   |`/opt/compiler-explorer/libs/cctz/include`     |
 |[cmcstl2](https://github.com/CaseyCarter/cmcstl2) |  trunk   |`/opt/compiler-explorer/libs/cmcstl2/include`  |
 |[ctre](https://github.com/hanickadot/compile-time-regular-expressions)| trunk   |`/opt/compiler-explorer/libs/ctre/include` |
 |[dlib](http://dlib.net/)                          |  trunk   |`/opt/compiler-explorer/libs/dlib/trunk`       |
