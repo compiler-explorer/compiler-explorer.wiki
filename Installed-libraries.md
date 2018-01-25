@@ -8,9 +8,11 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 
 |           Library name                           |  Version |               Include path                    |
 |--------------------------------------------------|----------|-----------------------------------------------|
-|[Abseil](http://www.abseil.io)                    |  trunk   | `/opt/compiler-explorer/libs/abseil`          |
+|[Abseil](http://www.abseil.io)                    |  trunk   |`/opt/compiler-explorer/libs/abseil`           |
 |[Boost](http://www.boost.org/)                    |  1.65    |`/opt/compiler-explorer/libs/boost_1_65_0`     |
 |[Boost](http://www.boost.org/)                    |  1.64    |`/opt/compiler-explorer/libs/boost_1_64_0`     |
+|[Brigand](https://github.com/edouarda/brigand)    |  trunk   |`opt/compiler-explorer/libs/brigand/trunk/include`|
+|[Brigand](https://github.com/edouarda/brigand)    |  1.3.0   |`/opt/compiler-explorer/libs/brigand/1.3.0/include`|
 |[CCTZ](https://github.com/google/cctz)            |  trunk   |`/opt/compiler-explorer/libs/cctz/include`     |
 |[cmcstl2](https://github.com/CaseyCarter/cmcstl2) |  trunk   |`/opt/compiler-explorer/libs/cmcstl2/include`  |
 |[ctre](https://github.com/hanickadot/compile-time-regular-expressions)| trunk   |`/opt/compiler-explorer/libs/ctre/include` |
