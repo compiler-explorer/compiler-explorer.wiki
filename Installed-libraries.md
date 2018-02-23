@@ -27,7 +27,10 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |[ranges-v3](https://ericniebler.github.io/range-v3/index.html)| trunk   |`/opt/compiler-explorer/libs/rangesv3/trunk/include` |
 |[ranges-v3](https://ericniebler.github.io/range-v3/index.html)| 0.3.0   |`/opt/compiler-explorer/libs/rangesv3/0.3.0/include` |
 |[Kvasir::mpl](https://github.com/kvasir-io/mpl)   |  trunk   |`/opt/compiler-explorer/libs/kvasir/mpl/trunk/src`|
-|[xtensor](http://quantstack.net/xtensor)          |  trunk   |`/opt/compiler-explorer/libs/xtensor/include`  |
+|[xtensor](http://xtensor.readthedocs.io)          |  trunk   |`/opt/compiler-explorer/libs/xtensor/include`  |
+|[xsimd](http://xsimd.readthedocs.io)              |  trunk   |`/opt/compiler-explorer/libs/xsimd/include`    |
+|[xtl](http://xtl.readthedocs.io)                  |  trunk   |`/opt/compiler-explorer/libs/xtl/include`      |
+
 
 
 ## D Libraries
