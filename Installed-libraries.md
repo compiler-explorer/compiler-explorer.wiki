@@ -55,7 +55,7 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/gsl-lite/include`| 
 
-|ranges-v3|[ericniebler.github.io/range-v3](https://ericniebler.github.io/range-v3)|
+|range-v3|[ericniebler.github.io/range-v3](https://ericniebler.github.io/range-v3)|
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/rangesv3/trunk/include`|   
 |1.2.0|`/opt/compiler-explorer/libs/rangesv3/0.3.0/include`|
