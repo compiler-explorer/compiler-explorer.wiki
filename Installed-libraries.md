@@ -55,6 +55,11 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/gsl-lite/include`| 
 
+|HFSM|[github.com/andrew-gresyk/HFSM](https://github.com/andrew-gresyk/HFSM)|
+|-|-|
+|trunk|`/opt/compiler-explorer/libs/hfsm/trunk`| 
+|0.8|`/opt/compiler-explorer/libs/hfsm/0.8`| 
+
 |range-v3|[ericniebler.github.io/range-v3](https://ericniebler.github.io/range-v3)|
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/rangesv3/trunk/include`|   
