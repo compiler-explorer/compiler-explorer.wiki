@@ -81,6 +81,8 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/xtl/include`| 
 
+**CE _C++_ Pro tip** : You can `#include` a Github permalink to a header file. (WARNING, transitive inclusion is not yet supported. For more information see [this discussion](https://github.com/mattgodbolt/compiler-explorer/issues/421#issuecomment-302671037))
+
 ## D Libraries
 |mir-algorithm|[docs.algorithm.dlang.io](http://docs.algorithm.dlang.io)|
 |-|-|
@@ -94,5 +96,3 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |trunk|`/opt/compiler-explorer/libs/d/mir-glas-trunk/source`|
 |0.2.3|`/opt/compiler-explorer/libs/d/mir-glas-v0.2.3/source`|
 |0.1.5|`/opt/compiler-explorer/libs/d/mir-glas-v0.1.5/source`|
-
-**CE _C++_ Pro tip** : You can `#include` a Github permalink to a header file. (WARNING, transitive inclusion is not yet supported. For more information see [this discussion](https://github.com/mattgodbolt/compiler-explorer/issues/421#issuecomment-302671037))
