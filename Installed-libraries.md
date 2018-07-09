@@ -39,6 +39,11 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |trunk|`/opt/compiler-explorer/libs/dlib/trunk`|   
 |19.7|`/opt/compiler-explorer/libs/dlib/v19.7`|
 
+|doctest|[github.com/onqtam/doctest](https://github.com/onqtam/doctest)|
+|-|-|
+|trunk|`/opt/compiler-explorer/libs/doctest/trunk/doctest`|
+|1.2.9|`/opt/compiler-explorer/libs/doctest/1.2.9/doctest`|
+
 |Eigen|[eigen.tuxfamily.org](https://eigen.tuxfamily.org)|
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/eigen/vtrunk`|   
