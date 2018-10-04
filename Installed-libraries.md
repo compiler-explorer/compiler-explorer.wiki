@@ -30,6 +30,10 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/cmcstl2/include`|   
 
+|ctbignum|[github.com/niekbouman/ctbignum](https://github.com/niekbouman/ctbignum)|
+|-|-|
+|trunk|`/opt/compiler-explorer/libs/ctbignum/include`|   
+
 |ctre|[github.com/hanickadot/compile-time-regular-expressions](https://github.com/hanickadot/compile-time-regular-expressions)|
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/ctre/include`|
