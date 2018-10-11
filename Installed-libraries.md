@@ -12,6 +12,7 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 
 |Boost|[boost.org](https://www.boost.org)|
 |-|-|
+|1.68|`/opt/compiler-explorer/libs/boost_1_68_0`|  
 |1.67|`/opt/compiler-explorer/libs/boost_1_67_0`|   
 |1.66|`/opt/compiler-explorer/libs/boost_1_66_0`|
 |1.65|`/opt/compiler-explorer/libs/boost_1_65_0`|   
@@ -61,6 +62,8 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |fmt|[fmtlib.net](http://fmtlib.net/latest/index.html)|
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/fmt/trunk/include`|
+|5.2.0|`/opt/compiler-explorer/libs/fmt/5.2.0/include`|
+|5.1.0|`/opt/compiler-explorer/libs/fmt/5.1.0/include`|
 |5.0.0|`/opt/compiler-explorer/libs/fmt/5.0.0/include`|
 |4.1.0|`/opt/compiler-explorer/libs/fmt/4.1.0/include`|
 |4.0.0|`/opt/compiler-explorer/libs/fmt/4.0.0/include`|
