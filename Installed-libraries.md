@@ -87,7 +87,7 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |0.10|`/opt/compiler-explorer/libs/hfsm/0.10`|  
 |0.8|`/opt/compiler-explorer/libs/hfsm/0.8`|
 
-|outcome|[https://ned14.github.io/outcome](https://ned14.github.io/outcome)|
+|outcome|[ned14.github.io/outcome](https://ned14.github.io/outcome)|
 |-|-|
 |trunk `outcome.hpp`|`/opt/compiler-explorer/libs/outcome/single-header`| 
 |trunk `outcome-basic.hpp`|`/opt/compiler-explorer/libs/outcome/single-header`| 
