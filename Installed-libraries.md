@@ -48,6 +48,8 @@ Compiler Explorer has a number of pre-installed libraries. They can be added by 
 |-|-|
 |trunk|`/opt/compiler-explorer/libs/doctest/trunk/doctest`|
 |1.2.9|`/opt/compiler-explorer/libs/doctest/1.2.9/doctest`|
+|2.0.0|`/opt/compiler-explorer/libs/doctest/2.0.0/doctest`|
+|2.0.1|`/opt/compiler-explorer/libs/doctest/2.0.1/doctest`|
 
 |Eigen|[eigen.tuxfamily.org](https://eigen.tuxfamily.org)|
 |-|-|
