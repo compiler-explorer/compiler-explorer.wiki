@@ -5,4 +5,5 @@
   **A**: Type Ctrl-S to save your output to a file, or simply preserve the shortened URL. We spend a considerable amount of effort to make sure the saved links you make are permanent. So that should be enough to save it "for another time". The (default) short link stores the code and layout on our servers (where it's backed up and kept as safe as we can configure). The long link encodes the code and layout in a (very long) URL: so at least you know the data's safe.
 
 * **Q**: How can I quickly disable automatic compile-on-change?
+
   **A**: Choose the "More" dropdown at the top of the page and deselect "Compile automatically when source changes" under the "Settings" submenu.   To trigger a compilation manually, type Ctrl-Enter, or right-click on the listing to pop up a context menu and choose "Compile."
