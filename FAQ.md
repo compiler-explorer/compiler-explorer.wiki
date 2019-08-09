@@ -7,3 +7,7 @@
 * **Q**: How can I quickly disable automatic compile-on-change?
 
   **A**: Choose the "More" dropdown at the top of the page and deselect "Compile automatically when source changes" under the "Settings" submenu.   To trigger a compilation manually, type Ctrl-Enter, or right-click on the listing to pop up a context menu and choose "Compile."
+
+* **Q**: How can I get verbose/debug output from Compiler Explorer? How do I get it to log the compiler command line executed?
+
+  **A**: make EXTRA_ARGS="--debug"
