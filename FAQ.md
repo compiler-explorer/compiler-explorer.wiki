@@ -11,3 +11,7 @@
 * **Q**: How can I get verbose/debug output from Compiler Explorer when running locally? How do I get it to log the compiler command line executed?
 
   **A**: Run Compiler Explorer with the `--debug` flag e.g. `make EXTRA_ARGS="--debug"`
+
+* **Q**: Is there a simple way to dump GCC intermediate representations from compiler explorer ?
+-fdump-tree-all shows nothing.
+* **A**: Click the "+" on the compiler output and pick "GCC Tree/RTL Viewer."
