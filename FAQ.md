@@ -14,4 +14,4 @@
 
 * **Q**: Is there a simple way to dump GCC intermediate representations from compiler explorer ?
 -fdump-tree-all shows nothing.
-* **A**: Click the "+" on the compiler output and pick "GCC Tree/RTL Viewer."
+  **A**: Click the "+" on the compiler output and pick "GCC Tree/RTL Viewer."
