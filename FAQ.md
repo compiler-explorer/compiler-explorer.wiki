@@ -10,7 +10,7 @@
 
 * **Q**: How can I tell which compiler options are set?
 
-  **A**: Click the green checkmark or orange exclamation icon to the right of the compiler, a popup will appear with all the command-line options that were used during compilation.
+  **A**: Click the green/orange checkmark or red cross icon to the right of the compiler, a popup will appear with all the command-line options that were used during compilation.
 
 * **Q**: How can I see possible or commonly used compiler options?
 
