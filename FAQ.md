@@ -10,8 +10,6 @@
 
 * **Q**: How can I tell which compiler options are set?
 
-![compiler flags drop-down](file:///tmp/compiler_options.png)
-
   **A**: Click on the down-arrow button to the right of "compiler options" near the top-right corner of the screen.
 
 * **Q**: How can I get verbose/debug output from Compiler Explorer when running locally? How do I get it to log the compiler command line executed?
