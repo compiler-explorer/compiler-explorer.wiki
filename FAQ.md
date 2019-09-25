@@ -8,6 +8,12 @@
 
   **A**: Type `Ctrl-Shift-Enter` to toggle the behaviour, or choose the "More" dropdown at the top of the page and deselect "Compile automatically when source changes" under the "Settings" submenu. To trigger a compilation manually, type `Ctrl-Enter`, or right-click on the listing to pop up a context menu and choose "Compile".
 
+* **Q**: How can I tell which compiler options are set?
+
+![compiler flags drop-down](file:///tmp/compiler_options.png)
+
+  **A**: Click on the down-arrow button to the right of "compiler options" near the top-right corner of the screen.
+
 * **Q**: How can I get verbose/debug output from Compiler Explorer when running locally? How do I get it to log the compiler command line executed?
 
   **A**: Run Compiler Explorer with the `--debug` flag e.g. `make EXTRA_ARGS="--debug"`
