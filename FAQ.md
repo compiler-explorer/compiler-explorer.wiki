@@ -10,7 +10,11 @@
 
 * **Q**: How can I tell which compiler options are set?
 
-  **A**: Click on the down-arrow button to the right of "compiler options" near the top-right corner of the screen.
+  **A**: Click the green checkmark or orange exclamation icon to the right of the compiler, a popup will appear with all the command-line options that were used during compilation.
+
+* **Q**: How can I see possible or commonly used compiler options?
+
+  **A**: Click on the down-arrow button to the right of "compiler options" near the top-right corner of the screen. For a full listing, you can usually use --help or -h to view the help page in the output/error pane.
 
 * **Q**: How can I get verbose/debug output from Compiler Explorer when running locally? How do I get it to log the compiler command line executed?
 
