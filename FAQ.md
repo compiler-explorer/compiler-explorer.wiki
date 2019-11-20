@@ -27,7 +27,7 @@
 
 * **Q**: Can I include a file from an url?
 
-  **A**: Compiler Explorer also has the ability to include raw text to your source, by abusing the `#include` directive.
+  **A**: Compiler Explorer has the ability to include raw text to your source, by abusing the `#include` directive.
 
   ```c++
   #include <url_to_text_to_include>
