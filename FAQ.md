@@ -22,4 +22,17 @@
 
 * **Q**: Is there a simple way to dump GCC intermediate representations from compiler explorer ?
 -fdump-tree-all shows nothing.
+
   **A**: Click the "+" on the compiler output and pick "GCC Tree/RTL Viewer."
+
+* **Q**: Can I include a file from an url?
+
+  **A**: Compiler Explorer also has the ability to include raw text to your source, by abusing the `#include` directive.
+
+  ```c++
+  #include <url_to_text_to_include>
+  ...
+  ```
+  (See this link a live example: https://godbolt.org/z/Pv0K0c)
+
+  Note that the URL has to allow for cross domain requests for this to work.
