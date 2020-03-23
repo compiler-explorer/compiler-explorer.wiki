@@ -36,3 +36,7 @@
   (See this link a live example: https://godbolt.org/z/Pv0K0c)
 
   Note that the URL has to allow for cross domain requests for this to work.
+
+* **Q**: How long are the short URLs valid for?
+
+  **A**: To the best of our ability: **FOREVER**. The short URLs are stored in a backed-up storage on Amazon S3, along with a small database to let us find them quickly. As of current write (March 23rd 2020), the storage takes up ~1GB, and so we don't ever anticipate having issues with storage costs. We also take pains to ensure the compilers and settings specified in the short URLs remain working too.
