@@ -40,3 +40,7 @@
 * **Q**: How long are the short URLs valid for?
 
   **A**: To the best of our ability: **FOREVER**. The short URLs are stored in a backed-up storage on Amazon S3, along with a small database to let us find them quickly. As of current write (March 23rd 2020), the storage takes up ~1GB, and so we don't ever anticipate having issues with storage costs. We also take pains to ensure the compilers and settings specified in the short URLs remain working too.
+
+* **Q**: How many threads can I spawn from a program run here?
+
+  **A**: Normally, three. But if you use `-fsanitize=thread`, on compilers that support it, that uses up one spawned thread, leaving two for you. You may need to add a compile option such as `-pthread`. For more advanced cases you might need a support library such as TBB (note the "Include libs" icon above the compile window), and then any other libraries it depends on, such as `-ldl -lrt`.
